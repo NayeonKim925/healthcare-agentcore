@@ -1,0 +1,22 @@
+# 환경변수 / 자격증명
+.env
+.env.*
+*.pem
+*.key
+credentials
+.aws/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+
+# IDE / OS
+.vscode/
+.DS_Store
+
+# 로그 / 캐시
+*.log
+.cache/
